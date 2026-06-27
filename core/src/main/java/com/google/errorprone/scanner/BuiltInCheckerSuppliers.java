@@ -230,6 +230,7 @@ import com.google.errorprone.bugpatterns.JavaUtilDateChecker;
 import com.google.errorprone.bugpatterns.JdkObsolete;
 import com.google.errorprone.bugpatterns.LabelledBreakTarget;
 import com.google.errorprone.bugpatterns.LambdaFunctionalInterface;
+import com.google.errorprone.bugpatterns.LawOfDemeter;
 import com.google.errorprone.bugpatterns.ListRemoveAmbiguous;
 import com.google.errorprone.bugpatterns.LiteByteStringUtf8;
 import com.google.errorprone.bugpatterns.LiteEnumValueOf;
@@ -1293,6 +1294,7 @@ public final class BuiltInCheckerSuppliers {
           IterablePathParameter.class,
           Java8ApiChecker.class,
           LambdaFunctionalInterface.class,
+          LawOfDemeter.class,
           LongLiteralLowerCaseSuffix.class,
           MethodCanBeStatic.class,
           MissingBraces.class,
